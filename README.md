@@ -4,6 +4,8 @@ A Game of Thrones inspired custom GRUB boot menu theme.
 
 ## Preview
 
+![GOT GRUB theme preview](/home/aditya22/Downloads/preview.jpeg)
+
 The theme uses:
 
 - `background.png` as the full-screen background.
