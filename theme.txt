@@ -1,0 +1,28 @@
+desktop-image: "background.png"
+
++ image {
+    top = 5%
+    left = 28%
+    file = "got_title.png"
+}
+
++ boot_menu {
+    left = 28%
+    top = 32%
+    width = 44%
+    height = 38%
+    item_font = "Cinzel Regular 18"
+    item_color = "#ffffff"
+    selected_item_color = "#ffd700"
+    item_height = 54
+    item_padding = 16
+    selected_item_pixmap_style = "menu_select_*.png"
+}
+
++ label {
+    top = 86%
+    left = 38%
+    text = "FIRE AND BLOOD"
+    font = "Cinzel Regular 22"
+    color = "#f5e6a8"
+}/
