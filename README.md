@@ -3,8 +3,7 @@
 A Game of Thrones inspired custom GRUB boot menu theme.
 
 ## Preview
-
-![GOT GRUB theme preview](/home/aditya22/Downloads/preview.jpeg)
+![GOT GRUB theme preview](preview.jpeg)
 
 The theme uses:
 
